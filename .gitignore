@@ -1,0 +1,13 @@
+# Virtual Environment
+Lib/
+Scripts/
+pyvenv.cfg
+
+# PyInstaller / Build
+build/
+__pycache__/
+*.pyc
+
+# IDE / System
+.vscode/
+.DS_Store
