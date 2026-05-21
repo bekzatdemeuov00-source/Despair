@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['c:\\Users\\Jack\\OneDrive\\Документы\\vscode\\despair 1\\main.py'],
+    ['c:\\Users\\Jack\\OneDrive\\Документы\\vscode\\Despair\\main.py'],
     pathex=[],
     binaries=[],
     datas=[],
